@@ -1,0 +1,106 @@
+﻿<Window x:Class="WpfApp1.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:WpfApp1"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="450" Width="800">
+    <Window.Resources>
+        <Style x:Key="Obvodka" TargetType="Border">
+            <Setter Property="BorderBrush" Value="#A9A9AC" />
+            <Setter Property="BorderThickness" Value="2" />
+        </Style>
+        <Style x:Key="Grey_razdel" TargetType="Border">
+            <Setter Property="Background" Value="#CCCCCC"/>
+            <Setter Property="Height" Value="1"/>
+            <Setter Property="Margin" Value="5,0,5,0"/>
+        </Style>
+        <Style x:Key="TextBox_no_gran" TargetType="TextBox">
+            <Setter Property="Background" Value="Transparent"/>
+            <Setter Property="BorderBrush" Value="Transparent"/>
+            <Setter Property="BorderThickness" Value="0"/>
+        </Style>
+    </Window.Resources>
+    <Grid x:Name="awjfhbw">
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition/>
+            <ColumnDefinition Width="1.5*"/>
+            <ColumnDefinition/>
+        </Grid.ColumnDefinitions>
+        <ScrollViewer Grid.Column="1"
+                      VerticalScrollBarVisibility="Auto"
+                      HorizontalScrollBarVisibility="Disabled">
+            <Grid x:Name="aw">
+                <Grid.RowDefinitions>
+                    <RowDefinition/>
+                    <RowDefinition/>
+                    <RowDefinition/>
+                    <RowDefinition/>
+                </Grid.RowDefinitions>
+                <StackPanel Orientation="Horizontal" Grid.Row="0">
+                    <Border Margin="5,0,5,0" Style="{StaticResource Obvodka}" Height="Auto" Width="Auto" VerticalAlignment="Top" HorizontalAlignment="Left">
+                        <Grid x:Name="waejfhgawjb">
+                            <Grid.RowDefinitions>
+                                <RowDefinition/>
+                                <RowDefinition Height="2*"/>
+                            </Grid.RowDefinitions>
+                            <Grid Grid.Row="1">
+                                <Grid.ColumnDefinitions>
+                                    <ColumnDefinition/>
+                                    <ColumnDefinition/>
+                                </Grid.ColumnDefinitions>
+                                <StackPanel Grid.Column="0">
+                                    <TextBox Style="{StaticResource TextBox_no_gran}" Margin="3,0,0,0" Text="Пред"/>
+                                    <Border Style="{StaticResource Grey_razdel}"/>
+                                    <TextBlock Margin="5,0,0,0" Text="Предыстория"/>
+                                    <TextBox Style="{StaticResource TextBox_no_gran}" Margin="3,0,0,0" Text="dfg"/>
+                                    <Border Style="{StaticResource Grey_razdel}"/>
+                                    <TextBlock Margin="5,0,0,0" Text="Вид"/>
+                                </StackPanel>
+                                <StackPanel Grid.Column="1">
+                                    <TextBox Style="{StaticResource TextBox_no_gran}" Margin="3,0,0,0" Text="Йцу"/>
+                                    <Border Style="{StaticResource Grey_razdel}"/>
+                                    <TextBlock Margin="5,0,0,0" Text="Класс"/>
+                                    <TextBox Style="{StaticResource TextBox_no_gran}" Margin="3,0,0,0" Text="уывкпру"/>
+                                    <Border Style="{StaticResource Grey_razdel}"/>
+                                    <TextBlock Margin="5,0,0,0" Text="Подкласс"/>
+                                </StackPanel>
+                            </Grid>
+                            <StackPanel>
+                                <TextBox Style="{StaticResource TextBox_no_gran}" Margin="3,0,0,0" Text="Асфель"/>
+                                <Border Style="{StaticResource Grey_razdel}"/>
+                                <TextBlock VerticalAlignment="Bottom" Margin="5,0,0,0" Text="Имя персонажа" />
+                            </StackPanel>
+                        </Grid>
+                    </Border>
+                    <Border Margin="5,0,5,0" Style="{StaticResource Obvodka}" Height="Auto" Width="Auto" VerticalAlignment="Top">
+                        <Grid x:Name="asdfasj">
+                            <Grid.RowDefinitions>
+                                <RowDefinition/>
+                                <RowDefinition/>
+                            </Grid.RowDefinitions>
+                            <TextBox Margin="0,0,0,15" Style="{StaticResource TextBox_no_gran}" HorizontalAlignment="Center" VerticalAlignment="Center" Text="1"/>
+                            <Ellipse Width="30"
+                                     Height="30"
+                                     Margin="0,0,0,15"
+                                     StrokeThickness="2"
+                                     Stroke="Gray">
+                            </Ellipse>
+                            <TextBlock VerticalAlignment="Bottom" Width="50" Height="15" Text="Уровень"/>
+                            <StackPanel Grid.Row="1">
+                                <TextBlock HorizontalAlignment="Center" Text="Опыт"/>
+                                <TextBox Style="{StaticResource TextBox_no_gran}" Margin="5,0,0,0" Text=""/>
+                                <Border Style="{StaticResource Grey_razdel}"/>
+                            </StackPanel>
+                        </Grid>
+                    </Border>
+                    <Border Margin="5,0,5,0" Style="{StaticResource Obvodka}" Height="100" Width="100" VerticalAlignment="Top">
+                        
+                    </Border>
+                </StackPanel>
+            </Grid>
+            
+        </ScrollViewer>
+    </Grid>
+</Window>
